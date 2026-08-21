@@ -1,0 +1,59 @@
+{
+  "count": 5,
+  "expectedSize": [
+    1000,
+    750
+  ],
+  "outputMirror": {
+    "updated": true,
+    "discovery": "existing-ancestor-output-directory",
+    "hashesMatchPortfolio": true
+  },
+  "files": [
+    {
+      "name": "01-cover-kpi-command-center.png",
+      "size": [
+        1000,
+        750
+      ],
+      "bytes": 114743,
+      "sha256": "77814cad26161f8f7b8c0ca4edb72330467c67b720770d73ad53ac2bac033d9b"
+    },
+    {
+      "name": "02-executive-dashboard.png",
+      "size": [
+        1000,
+        750
+      ],
+      "bytes": 130166,
+      "sha256": "e57d627d1db506807a6f61a402a8ccd729ea1dc3bf3258b713ec7f605beff7b4"
+    },
+    {
+      "name": "03-formula-data-model.png",
+      "size": [
+        1000,
+        750
+      ],
+      "bytes": 238584,
+      "sha256": "8d85dcde95d283005083e6e14dcbac8de2a4e0b6e414fe674c694e15921df18a"
+    },
+    {
+      "name": "04-controls-and-qa.png",
+      "size": [
+        1000,
+        750
+      ],
+      "bytes": 190900,
+      "sha256": "bacd361fffd7f6f359025e702f698f0e0fa138986e1d736ae868139436aef5cf"
+    },
+    {
+      "name": "05-delivery-and-guide.png",
+      "size": [
+        1000,
+        750
+      ],
+      "bytes": 143891,
+      "sha256": "787076f93c17003c249a04c05149ceb829170f2a3fe6c89948ffbb9988b31643"
+    }
+  ]
+}

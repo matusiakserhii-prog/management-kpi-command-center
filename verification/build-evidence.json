@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-08-21T00:17:49.095Z",
+  "workbook": {
+    "path": "deliverables/management-kpi-command-center.xlsx",
+    "bytes": 79742,
+    "sha256": "0bd647dab3aa7e2d168b8c8a6c0001d71633a61780aeddfcbdd3c43fe093d7d3"
+  },
+  "outputMirror": {
+    "updated": true,
+    "discovery": "existing-ancestor-output-directory",
+    "sha256": "0bd647dab3aa7e2d168b8c8a6c0001d71633a61780aeddfcbdd3c43fe093d7d3",
+    "hashMatchesDeliverable": true
+  },
+  "sheets": [
+    "Inputs",
+    "Data",
+    "Calculations",
+    "Dashboard",
+    "QA",
+    "Guide"
+  ],
+  "syntheticRows": 192,
+  "formulaCapacityRows": 296,
+  "nativeCharts": 2,
+  "qaChecks": 12,
+  "dashboardInspect": "{\"kind\":\"table\",\"sheet\":\"Dashboard\",\"address\":\"A1:L40\",\"rows\":40,\"cols\":12,\"values\":[[\"Executive Operations & Sales Command Center\",null,null,null,null,null,null,null,null,null,null,null],[\"Formula-driven scorecard • selected view updates from Inputs • independent synthetic demo\",null,null,null,null,null,null,null,null,null,null,null],[\"Selected view\",null,null,\"All Regions\",null,null,\"Reporting year\",null,null,2026,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[\"REVENUE\",null,null,\"TARGET ATTAINMENT\",null,null,\"GROSS MARGIN\",null,null,\"ON-TIME DELIVERY\",null,null],[2376283.45,null,null,1.0155057478632479,null,null,0.4100350275974021,null,null,0.8043478260869565,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[\"ON TRACK\",null,null,\"ON TRACK\",null,null,\"ON TRACK\",null,null,\"BELOW TARGET\",null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[\"AVG DELIVERY DAYS\",null,null,\"ORDERS\",null,null,\"OPEN ORDERS\",null,null,\"UNITS\",null,null],[3.989130434782609,null,null,188,null,null,4,null,null,6960,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[\"ON TRACK\",null,null,\"HEALTHY VOLUME\",null,null,\"HEALTHY BACKLOG\",null,null,\"HEALTHY ACTIVITY\",null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[\"MANAGEMENT FOCUS\",null,null,null,null,null,null,null,null,null,null,null],[\"Metric\",\"Actual\",\"Target\",\"Decision signal\",null,\"Refresh workflow\\n1. Paste order-level rows in Data.\\n2. Copy the gray formula columns for any added rows.\\n3. Update blue assumptions in Inputs.\\n4. Confirm QA shows MODEL STATUS: PASS.\",null,null,null,null,null,null],[\"Revenue\",2376283.45,2340000,\"On track\",null,null,null,null,null,null,null,null],[\"Gross Margin\",0.4100350275974021,0.38,\"On track\",null,null,null,null,null,null,null,null],[\"On-Time Delivery\",0.8043478260869565,0.9,\"Improve delivery reliability\",null,null,null,null,null,null,null,null],[\"Delivery Days\",3.989130434782609,5,\"On track\",null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null,null,null,null],[\"Independent synthetic demo • actual implementation, formulas, charts, validation, and QA controls are fully functional\",null,null,null,null,null,null,null,null,null,null,null]]}",
+  "qaInspect": "{\"kind\":\"table\",\"sheet\":\"QA\",\"address\":\"A1:F19\",\"rows\":19,\"cols\":6,\"values\":[[\"Model QA & Reconciliation Control Center\",null,null,null,null,null],[\"PASS means every required integrity, completeness, and rollup check is within tolerance.\",null,null,null,null,null],[\"MODEL STATUS\",\"PASS\",null,null,null,null],[null,null,null,null,null,null],[\"Check\",\"Delta / Exception Count\",\"Tolerance\",\"Where to fix\",\"Purpose\",\"Status\"],[\"Expected order row count\",0,0,\"Data / Inputs\",\"Detect missing or extra source rows\",\"PASS\"],[\"Order IDs are unique\",0,0,\"Data column A\",\"Prevent double-counted orders\",\"PASS\"],[\"Every region is mapped\",0,0,\"Data column D\",\"Keep regional views complete\",\"PASS\"],[\"Revenue rollup reconciles\",9.313225746154785e-10,0.01,\"Calculations\",\"Tie dashboard revenue to source\",\"PASS\"],[\"Gross profit identity\",8.149072527885437e-10,0.01,\"Data columns K:N\",\"Revenue less COGS equals gross profit\",\"PASS\"],[\"Delivered orders have dates\",0,0,\"Data column R\",\"Protect service-level calculation\",\"PASS\"],[\"On-time labels cover deliveries\",0,0,\"Data column T\",\"Ensure complete SLA classification\",\"PASS\"],[\"Targets are positive\",0,0,\"Inputs B7:B11\",\"Prevent invalid management targets\",\"PASS\"],[\"Regional target shares total 100%\",0,0.0001,\"Inputs J4:J7\",\"Reconcile target allocation\",\"PASS\"],[\"Selected region is valid\",0,0,\"Inputs B6\",\"Keep selector logic valid\",\"PASS\"],[\"Gross margin total reconciles\",0,0.0001,\"Calculations total\",\"Tie margin KPI to gross profit\",\"PASS\"],[\"No negative revenue\",0,0,\"Data pricing fields\",\"Catch impossible order economics\",\"PASS\"],[null,null,null,null,null,null],[\"MODEL STATUS does not replace business judgment; it confirms internal workbook consistency only.\",null,null,null,null,null]]}",
+  "formulaErrorScan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "renderFiles": [
+    "renders/inputs.png",
+    "renders/data.png",
+    "renders/calculations.png",
+    "renders/dashboard.png",
+    "renders/qa.png",
+    "renders/guide.png"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "verifiedAt": "2026-08-21T00:18:00.872Z",
+  "workbookPath": "deliverables/management-kpi-command-center.xlsx",
+  "fileSizeBytes": 79742,
+  "sha256": "0bd647dab3aa7e2d168b8c8a6c0001d71633a61780aeddfcbdd3c43fe093d7d3",
+  "outputMirror": {
+    "present": true,
+    "discovery": "existing-ancestor-output-directory",
+    "sha256": "0bd647dab3aa7e2d168b8c8a6c0001d71633a61780aeddfcbdd3c43fe093d7d3",
+    "hashMatchesDeliverable": true
+  },
+  "sheets": [
+    "Inputs",
+    "Data",
+    "Calculations",
+    "Dashboard",
+    "QA",
+    "Guide"
+  ],
+  "metrics": {
+    "sourceRows": 192,
+    "revenue": 2376283.45,
+    "targetAttainment": 1.0155057478632479,
+    "grossMargin": 0.4100350275974021,
+    "onTimeDelivery": 0.8043478260869565,
+    "averageDeliveryDays": 3.989130434782609,
+    "orders": 188,
+    "openOrders": 4,
+    "units": 6960
+  },
+  "modelStatus": "PASS",
+  "qaPassCount": 12,
+  "nativeChartCount": 2,
+  "formulaEvidence": {
+    "C5": "=IF(B5=\"\",\"\",DATE(YEAR(B5),MONTH(B5),1))",
+    "K5": "=IF(A5=\"\",\"\",ROUND(H5*I5*(1-J5),2))",
+    "M5": "=IF(A5=\"\",\"\",ROUND(H5*L5,2))",
+    "N5": "=IF(A5=\"\",\"\",K5-M5)",
+    "O5": "=IF(A5=\"\",\"\",IFERROR(N5/K5,0))",
+    "S5": "=IF(R5=\"\",\"\",R5-B5)",
+    "T5": "=IF(A5=\"\",\"\",IF(R5=\"\",\"Pending\",IF(R5<=Q5,\"Yes\",\"No\")))",
+    "V5": "=IF(A5=\"\",\"\",COUNTIF($A$5:$A$300,A5))",
+    "W5": "=IF(D5=\"\",\"\",IF(COUNTIF('Inputs'!$I$4:$I$7,D5)=1,\"Valid\",\"Invalid\"))"
+  },
+  "calculationFormulaEvidence": {
+    "C5": "=SUMIFS('Data'!$K$5:$K$300,'Data'!$C$5:$C$300,$A5,'Data'!$D$5:$D$300,IF('Inputs'!$B$6=\"All Regions\",\"*\",'Inputs'!$B$6),'Data'!$P$5:$P$300,\"<>Cancelled\")",
+    "D5": "=IF('Inputs'!$B$6=\"All Regions\",'Inputs'!$B$7,'Inputs'!$B$7*SUMIF('Inputs'!$I$4:$I$7,'Inputs'!$B$6,'Inputs'!$J$4:$J$7))",
+    "G18": "=IFERROR(F18/C18,0)",
+    "H18": "=IFERROR(COUNTIFS('Data'!$D$5:$D$300,IF('Inputs'!$B$6=\"All Regions\",\"*\",'Inputs'!$B$6),'Data'!$T$5:$T$300,\"Yes\")/COUNTIFS('Data'!$D$5:$D$300,IF('Inputs'!$B$6=\"All Regions\",\"*\",'Inputs'!$B$6),'Data'!$P$5:$P$300,\"Delivered\"),0)",
+    "I18": "=IFERROR(SUMIFS('Data'!$S$5:$S$300,'Data'!$D$5:$D$300,IF('Inputs'!$B$6=\"All Regions\",\"*\",'Inputs'!$B$6),'Data'!$P$5:$P$300,\"Delivered\")/COUNTIFS('Data'!$D$5:$D$300,IF('Inputs'!$B$6=\"All Regions\",\"*\",'Inputs'!$B$6),'Data'!$P$5:$P$300,\"Delivered\"),0)"
+  },
+  "errorScan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "checks": {
+    "expectedSheetsPresent": true,
+    "modelStatusPass": true,
+    "allQaChecksPass": true,
+    "nativeChartsPresent": true,
+    "syntheticSourceRows": true,
+    "nonCancelledOrderCount": true,
+    "formulaColumnsPresent": true,
+    "calculationFormulasPresent": true,
+    "noFormulaErrors": true,
+    "outputMirrorHashMatches": true
+  },
+  "allChecksPass": true
+}

@@ -1,0 +1,9 @@
+node_modules/
+renders/
+.audit/
+__pycache__/
+*.pyc
+*.inspect.ndjson
+.DS_Store
+Thumbs.db
+~$*.xlsx
