@@ -66,6 +66,7 @@ No volatile formulas, external workbook links, VBA, macros, Power Query, or hidd
 ## Repository map
 
 ```text
+.github/workflows/ci.yml     Active Linux release verification
 deliverables/                 Final workbook
 docs/                         Architecture, validation, and commercial copy
 portfolio/                    Five Upwork-ready 1000×750 visuals
@@ -87,6 +88,10 @@ The repository does not depend on a particular parent directory:
 - Set `KPI_COMMAND_CENTER_WORKBOOK` only when the verifier should inspect an external workbook copy.
 
 Workbook authoring requires a Node environment that provides `@oai/artifact-tool`; portfolio rendering requires Python with Pillow. End users only need the delivered `.xlsx`.
+
+## Automated release verification
+
+The active GitHub Actions workflow uses only Python's standard library. It verifies the workbook hash against both evidence files, checks the six-sheet and two-chart Open XML contract, requires at least 2,800 formula cells, rejects external links, VBA, encrypted or unsafe archive entries, confirms all five portfolio images are 1000×750, and then runs the repository privacy/archive audit. It does not require workbook-authoring credentials or private packages.
 
 ## Production boundaries
 
